@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-10T23:50:55+00:00",
+  "fetched_at": "2026-12-12T00:17:34+00:00",
   "source": "Jackson County Recorder of Deeds - Jackson County, MO",
   "date_range": {
-    "start": "2026-12-03",
-    "end": "2026-12-10",
-    "from": "2026-12-03",
-    "to": "2026-12-10"
+    "start": "2026-12-05",
+    "end": "2026-12-12",
+    "from": "2026-12-05",
+    "to": "2026-12-12"
   },
   "total": 0,
   "with_address": 0,
